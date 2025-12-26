@@ -1,0 +1,87 @@
+h1 {
+  text-align: center;
+  color: blue;
+  background-color: antiquewhite;
+  margin-bottom: 20px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+.top {
+  display: flex;
+  justify-content: center;
+}
+.display {
+  font-size: 2.5rem;
+  height: 100px;
+  text-align: center;
+  background-color: wheat;
+  margin: 10px;
+  width: 400px;
+}
+.outer {
+  display: flex;
+  justify-content: center;
+}
+.container {
+  display: grid;
+  grid-template-rows: repeat(3, 100px);
+  grid-template-columns: repeat(3, 100px);
+  justify-content: center;
+  align-items: center;
+  background-color: lightseagreen;
+  border: 20px solid lightseagreen;
+  gap: 33px;
+}
+.box {
+  height: 100px;
+  width: 100px;
+  background-color: white;
+}
+.indicate {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-evenly;
+  margin: 30px 0px;
+}
+.player {
+  height: 100px;
+  width: 100px;
+  background-color: white;
+}
+.indicate h2 {
+  background-color: antiquewhite;
+  text-align: center;
+}
+.symbol {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+span {
+  background-color: white;
+  font-size: 3rem;
+  position: relative;
+  top: 10px;
+}
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+input {
+  background-color: aliceblue;
+
+  width: 100px;
+  text-align: center;
+
+  margin: 40px;
+  margin-left: 35vw;
+  margin-right: 35vw;
+  width: 30vw;
+  height: 50px;
+  border-radius: 20px;
+}
